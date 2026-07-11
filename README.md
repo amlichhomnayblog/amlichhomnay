@@ -27,14 +27,6 @@ Trang GitHub Pages này đóng vai trò giới thiệu thương hiệu và đi�
 - Điện thoại: [+84 912 545 013](tel:+84912545013)
 - Email: [contact@amlichhomnay.net](mailto:contact@amlichhomnay.net)
 
-## Cấu trúc repository
-
-```text
-.
-├── index.html
-└── README.md
-```
-
 `index.html` là trang tĩnh có thể triển khai trực tiếp bằng GitHub Pages mà không cần quá trình build.
 
 ## Bản quyền
